@@ -1,0 +1,5 @@
+# Place your MovieLens dataset files here
+# Download from: https://grouplens.org/datasets/movielens/
+# Required files:
+# - ratings.csv
+# - movies.csv
